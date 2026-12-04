@@ -15,7 +15,7 @@ export const SAFETY_RULES = [
 ]
 
 // Exercices illustrés par une photo (JPG) plutôt que par un dessin (SVG)
-const PHOTOS = ['assis-debout', 'developpe-couche-sol', 'marche-laterale', 'pont-fessier', 'rowing-elastique']
+const PHOTOS = ['assis-debout', 'developpe-couche-sol', 'marche-laterale', 'pallof-press', 'pont-fessier', 'rowing-elastique']
 
 export const pictoSrc = id => `exercices/${id}.${PHOTOS.includes(id) ? 'jpg' : 'svg'}`
 
