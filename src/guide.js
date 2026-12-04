@@ -272,6 +272,7 @@ const OVERLAY_HTML = `
 
     <section id="g-setup" class="g-stack">
       <div class="g-card g-picto" id="g-picto"></div>
+      <button type="button" class="g-btn g-primary g-big" id="g-start">Commencer</button>
       <div class="g-card g-stack">
         <span class="g-lbl" id="g-amount-title">Répétitions</span>
         <div id="g-amounts" class="g-stack"></div>
@@ -330,7 +331,6 @@ const OVERLAY_HTML = `
           </select>
         </div>
       </div>
-      <button type="button" class="g-btn g-primary g-big" id="g-start">Commencer</button>
       <p class="g-hint">Garde l'écran allumé pendant la séance.</p>
     </section>
 
